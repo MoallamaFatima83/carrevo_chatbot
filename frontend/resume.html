@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume &amp; Interview — Carrevo</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%231e1b4b'/><text y='72' x='50' text-anchor='middle' font-size='62' font-family='system-ui,sans-serif' fill='%238b5cf6'>C</text></svg>">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="resume">
+  <div class="app-container">
+    <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+    <aside class="sidebar" id="sidebar"></aside>
+    <main class="chat-workspace feature-workspace">
+      <header class="chat-header">
+        <div class="header-left">
+          <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation sidebar">☰</button>
+          <div class="header-title-box"><h3>Resume &amp; Interview</h3><p>Build honest application materials and prepare with confidence</p></div>
+        </div>
+        <a class="header-chat-link" href="index.html">Return to Chat</a>
+      </header>
+      <div class="feature-page-content">
+        <section class="page-heading">
+          <p class="eyebrow">Career preparation</p>
+          <h1>Resume &amp; Interview Studio</h1>
+          <p>Generate a tailored resume draft or practice role-specific interview questions without leaving this page.</p>
+        </section>
+        <div class="feature-grid resume-grid">
+          <section class="feature-card">
+            <h2>What would you like to work on?</h2>
+            <form id="career-prep-form">
+              <label class="field-label" for="prep-mode">Preparation type</label>
+              <select id="prep-mode">
+                <option value="resume">Resume draft</option>
+                <option value="interview">Interview preparation</option>
+              </select>
+              <label class="field-label" for="target-role">Target role</label>
+              <input id="target-role" type="text" required placeholder="For example: nurse, teacher, accountant, or designer">
+              <div id="resume-template-group">
+                <label class="field-label" for="resume-template">Resume template</label>
+                <select id="resume-template">
+                  <option value="chronological">Chronological</option>
+                  <option value="project-based">Project-focused</option>
+                  <option value="education-first">Education-first</option>
+                </select>
+              </div>
+              <label class="field-label" for="experience-level">Experience level</label>
+              <select id="experience-level">
+                <option>Fresher / entry-level</option>
+                <option>Internship experience</option>
+                <option>Experienced professional</option>
+              </select>
+              <label class="field-label" for="candidate-details">Relevant skills, education, experience, or goals</label>
+              <textarea id="candidate-details" rows="6" placeholder="Share accurate details relevant to your profession. Leave out personal contact information."></textarea>
+              <button class="btn-primary" id="prep-submit" type="submit">Create resume draft</button>
+            </form>
+            <p class="field-help">Carrevo uses your details and placeholders for anything missing. Never invent credentials or experience.</p>
+          </section>
+          <section class="feature-card">
+            <div class="toolbar-row"><h2>Preparation guide</h2><span class="status-pill">Resume &amp; interview</span></div>
+            <div class="guide-grid">
+              <article class="guide-tile"><h3>Resume sections</h3><p>Contact header · Summary · Education · Skills · Projects · Experience · Certifications</p></article>
+              <article class="guide-tile"><h3>Project bullets</h3><p>Explain the problem, your contribution, the tools used, and a truthful outcome.</p></article>
+              <article class="guide-tile"><h3>Interview structure</h3><p>Use STAR: Situation, Task, Action, Result. Keep examples specific and honest.</p></article>
+              <article class="guide-tile"><h3>Common prompts</h3><p>“Tell me about yourself”, “Describe a challenge”, and “Why this role?”</p></article>
+            </div>
+            <p class="page-status" id="prep-status" role="status" aria-live="polite"></p>
+            <div class="generated-answer hidden" id="prep-result" aria-live="polite"></div>
+          </section>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="js/auth.js"></script>
+  <script src="js/sidebar.js"></script>
+  <script src="js/page-shell.js"></script>
+  <script src="js/resume-page.js"></script>
+</body>
+</html>

@@ -1,0 +1,180 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hi", "hello", "hey", "good morning", "good evening", "hey carrevo", "is anyone there", "howdy"],
+      "responses": ["Hi! I'm Carrevo, your career and skill guidance assistant. What would you like help with today?", "Hello! Ready to talk careers and skills — any field, any level?"]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "see you", "goodbye", "that's all", "quit", "exit", "talk later"],
+      "responses": ["Good luck with your career journey! Come back anytime.", "Bye! Feel free to return whenever you need guidance."]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["thanks", "thank you", "that helped", "appreciate it", "thanks a lot"],
+      "responses": ["You're welcome! Anything else on your mind?", "Happy to help — ask me anything else about your career."]
+    },
+    {
+      "tag": "career_advice_general",
+      "patterns": [
+        "what career should i pursue", "help me choose a career", "i don't know what job to do",
+        "suggest a career path", "which career is right for me", "career guidance", "confused about my career",
+        "best career options after 12th", "career options in india", "how to choose the right career",
+        "i am a bca student and need help planning my career",
+        "as a bca student what should i focus on for my future career",
+        "what career options fit a bca graduate interested in technology",
+        "how can i find an internship while studying bca",
+        "what internships should i apply for as a bca student",
+        "how do i get my first internship in technology",
+        "what technical skills should i learn to qualify for entry level jobs",
+        "which technical skills are most valuable for my career goals",
+        "what skills do employers look for in fresh graduates",
+        "what non coding careers can i pursue with a computer science degree",
+        "i want a technology career that does not involve programming",
+        "what are good non programming jobs for computer applications graduates",
+        "how should i prepare for my first job after graduation",
+        "how should i prepare for a job after graduation",
+        "what should i do now to become job ready",
+        "how can i build experience before applying for full time jobs",
+        "help me choose a career path based on my interests and strengths",
+        "how can i compare different career paths",
+        "which career path matches my skills and interests",
+        "how can i develop skills for the career i want",
+        "what should i learn to grow in my chosen career",
+        "how can i improve my skills for better career opportunities"
+      ],
+      "responses": [
+        "I can help. Tell me a few skills or subjects you enjoy, and I'll suggest matching career paths — try the skill assessment feature too."
+      ]
+    },
+    {
+      "tag": "field_exploration",
+      "patterns": [
+        "what jobs are there in arts", "careers in science field", "commerce career options",
+        "which field should i choose after 10th", "jobs in humanities", "careers in engineering",
+        "what can i do with an arts degree", "career options in commerce stream",
+        "jobs for science students", "career paths in medicine", "careers in law",
+        "career options in design", "jobs in media and journalism"
+      ],
+      "responses": [
+        "Great question — tell me which stream or field you're leaning toward (Arts, Science, Commerce, Engineering, Medicine, Law, Design, etc.) and I'll pull up options and current info for it."
+      ]
+    },
+    {
+      "tag": "skill_assessment",
+      "patterns": [
+        "assess my skills", "what are my strengths", "test my knowledge", "take a quiz",
+        "evaluate my skills", "how good am i at python", "check my skill level"
+      ],
+      "responses": ["Let's assess your skills — I can run a short quiz, or you can list your skills and I'll match them to careers."]
+    },
+    {
+      "tag": "course_recommendation",
+      "patterns": [
+        "what courses should i take", "best courses in science", "how to get into commerce field",
+        "courses after 12th arts", "which degree should i do", "best certification courses",
+        "online courses for data science", "courses to become a doctor", "courses for graphic design",
+        "what to study for accounting", "diploma vs degree", "best courses after graduation"
+      ],
+      "responses": [
+        "Tell me the field or goal (e.g. medicine, accounting, design, engineering) and I'll look up current course and certification options for it."
+      ]
+    },
+    {
+      "tag": "resume_tips",
+      "patterns": [
+        "help with my resume", "resume tips", "how to write a cv", "improve my resume",
+        "resume advice", "cv feedback"
+      ],
+      "responses": [
+        "For a strong resume: lead with quantified achievements, tailor keywords to the job description, keep it to one page early-career, and list skills relevant to the target role."
+      ]
+    },
+    {
+      "tag": "interview_tips",
+      "patterns": [
+        "interview tips", "how to prepare for an interview", "interview advice",
+        "nervous about interview", "common interview questions"
+      ],
+      "responses": [
+        "Prepare with the STAR method for behavioral questions, research the company, prepare 2-3 questions to ask them, and practice explaining your projects clearly."
+      ]
+    },
+    {
+      "tag": "learning_resources",
+      "patterns": [
+        "how do i learn python", "resources to learn sql", "where can i learn machine learning",
+        "best courses for data science", "how to upskill", "learning path for web development",
+        "how to learn accounting", "resources to learn painting", "how to improve my writing skills"
+      ],
+      "responses": [
+        "Good starting points: official documentation or textbooks, structured platforms like Coursera/edX, and building small real projects or portfolio pieces to apply what you learn."
+      ]
+    },
+    {
+      "tag": "salary_info",
+      "patterns": [
+        "what is the salary for data analyst", "how much do developers earn",
+        "salary range for this job", "average pay for ml engineer", "how much do doctors earn",
+        "salary for chartered accountant", "how much do teachers make", "average salary for lawyers"
+      ],
+      "responses": ["Salary varies a lot by location, experience, and employer — ask about a specific role and I'll look up current figures for it."]
+    },
+{
+  "tag": "job_search",
+  "patterns": [
+    "how to find a job",
+    "where to apply for jobs",
+    "job search tips",
+    "how to get hired",
+    "looking for a job",
+    "how to get a government job",
+    "how to find freelance work",
+    "job openings in my field"
+  ],
+  "responses": [
+    "Use LinkedIn, Indeed, and company career pages; tailor your resume and apply consistently."
+  ]
+},
+{
+  "tag": "career_recommendation",
+    "patterns": [
+  "which career is best for me",
+  "what career should i choose",
+  "which career should i choose",
+  "best career for me",
+  "career recommendation",
+  "recommend a career for me",
+  "what career is suitable for me",
+  "which career is suitable for me",
+  "career options for me",
+  "which career is best after bca",
+  "career options after bca",
+  "best career after bca",
+  "i am a bca student which career is best for me",
+  "i am a bca student what career should i choose",
+  "i know python and sql which career is best for me",
+  "i know python, sql and excel",
+  "i know python sql and excel",
+  "i know python, sql, and excel",
+  "i know python and sql and like working with data",
+  "which career is suitable for someone who knows python and sql",
+  "what career can i pursue with python and sql",
+  "i like working with data which career is best for me",
+  "what job is best for me",
+  "which job is suitable for me"
+  ],
+  "responses": [
+    "I can help you find suitable career options based on your skills, interests, education, and goals."
+  ]
+},
+
+{
+  "tag": "fallback",
+  "patterns": [],
+  "responses": ["I couldn't find an exact match in the local knowledge base. Ask about any subject, course, profession, career path, learning roadmap, skill assessment, resume, or interview topic. Custom questions can use the configured AI provider when it is available."]
+}
+  ]
+}
+   

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carrevo — AI &amp; Local Career, Course &amp; Skill Guidance</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%231e1b4b'/><text y='72' x='50' text-anchor='middle' font-size='62' font-family='system-ui,sans-serif' fill='%238b5cf6'>C</text></svg>">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="chat">
+  <div class="app-container">
+    <!-- Backdrop for mobile drawer -->
+    <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar"></aside>
+
+    <!-- Main Workspace -->
+    <main class="chat-workspace">
+      <header class="chat-header">
+        <div class="header-left">
+          <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Toggle Navigation Sidebar">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
+          <div class="header-title-box">
+            <h3 id="chat-title">Carrevo Guidance Assistant</h3>
+            <p id="chat-subtitle">Career recommendations, courses, code tutorials &amp; roadmaps</p>
+          </div>
+        </div>
+
+        <div class="header-right">
+          <div class="tts-controls hidden" id="tts-controls" aria-label="Voice playback controls">
+            <button type="button" class="tts-ctrl-btn" id="tts-pause-btn" title="Pause or resume voice output">⏸️ Pause</button>
+            <button type="button" class="tts-ctrl-btn tts-stop" id="tts-stop-btn" title="Stop voice output">⏹️ Stop</button>
+          </div>
+          <button type="button" class="voice-toggle-btn" id="voice-toggle" title="Toggle spoken replies" aria-label="Toggle spoken replies" aria-pressed="true">
+            <span id="voice-icon">🔊</span>
+            <span id="voice-label">Voice On</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Message stream -->
+      <section class="chat-window" id="chat-window" aria-live="polite">
+        <!-- Welcome hero screen (shown when conversation is new) -->
+        <div class="welcome-screen" id="welcome-screen">
+          <div class="welcome-hero">
+            <div class="hero-icon">🚀</div>
+            <h2>How can Carrevo guide you today?</h2>
+            <p>Explore learning, careers, professions, and skill development across technical and non-technical fields.</p>
+          </div>
+
+          <div class="prompt-suggestions">
+            <div class="prompt-card" data-prompt="Teach me the basics of accounting, with examples and a beginner learning plan">
+              <div class="prompt-card-icon">📚</div>
+              <div class="prompt-card-title">Learn a Subject</div>
+              <div class="prompt-card-desc">Start with concepts and examples in any field</div>
+            </div>
+
+            <div class="prompt-card" data-prompt="Create a learning roadmap to become a teacher">
+              <div class="prompt-card-icon">🗺️</div>
+              <div class="prompt-card-title">Career Roadmap</div>
+              <div class="prompt-card-desc">Build step-by-step learning milestones for a career</div>
+            </div>
+
+            <div class="prompt-card" data-prompt="I am interested in healthcare and helping people. What career paths could I explore?">
+              <div class="prompt-card-icon">🧭</div>
+              <div class="prompt-card-title">Explore Careers</div>
+              <div class="prompt-card-desc">Compare career directions from your interests and strengths</div>
+            </div>
+
+            <div class="prompt-card" data-prompt="Help me prepare for an interview for a marketing role">
+              <div class="prompt-card-icon">🎙️</div>
+              <div class="prompt-card-title">Interview Prep</div>
+              <div class="prompt-card-desc">Practice role-relevant questions and answer frameworks</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Input area -->
+      <footer class="chat-input-wrapper">
+        <div class="quick-chips-row">
+          <button type="button" class="chip-btn" data-msg="Make a Python developer roadmap">🗺️ Python Roadmap</button>
+          <button type="button" class="chip-btn" id="chip-assessment-btn">📊 Skill Assessment</button>
+          <button type="button" class="chip-btn" data-msg="How can I explore careers in teaching?">💼 Explore Teaching</button>
+          <button type="button" class="chip-btn" data-msg="Resume tips for beginners">📝 Resume Tips</button>
+          <button type="button" class="chip-btn" data-msg="Explain React hooks">⚛️ React Hooks</button>
+          <button type="button" class="chip-btn" id="chip-quiz-btn">🧠 Skills Quiz</button>
+        </div>
+
+        <form class="input-bar" id="input-form">
+          <button type="button" class="icon-btn" id="mic-btn" title="Speak to Carrevo" aria-label="Start voice input">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+              <path d="M12 14a3 3 0 0 0 3-3V6a3 3 0 0 0-6 0v5a3 3 0 0 0 3 3z"/>
+              <path d="M19 11a1 1 0 0 0-2 0 5 5 0 0 1-10 0 1 1 0 0 0-2 0 7 7 0 0 0 6 6.92V21h2v-3.08A7 7 0 0 0 19 11z"/>
+            </svg>
+          </button>
+
+          <input type="text" id="text-input" placeholder="Ask about any subject, course, profession, career, or interview..." autocomplete="off" aria-label="Message to Carrevo" enterkeyhint="send">
+
+          <button type="submit" class="icon-btn send-btn" id="send-btn" title="Send message" aria-label="Send message">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="22" y1="2" x2="11" y2="13"></line>
+              <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+            </svg>
+          </button>
+        </form>
+
+        <div class="input-status-row">
+          <p class="status-line" id="status-line" role="status" aria-live="polite">&nbsp;</p>
+          <label class="voice-autosend-toggle" title="Automatically submit recognized voice questions after silence">
+            <input type="checkbox" id="voice-autosend-toggle" checked>
+            <span>Auto-send voice</span>
+          </label>
+        </div>
+      </footer>
+    </main>
+  </div>
+
+  <script src="js/auth.js"></script>
+  <script src="js/sidebar.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/quiz.js"></script>
+</body>
+</html>

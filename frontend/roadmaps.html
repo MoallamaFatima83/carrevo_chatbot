@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learning Roadmaps — Carrevo</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%231e1b4b'/><text y='72' x='50' text-anchor='middle' font-size='62' font-family='system-ui,sans-serif' fill='%238b5cf6'>C</text></svg>">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="roadmaps">
+  <div class="app-container">
+    <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+    <aside class="sidebar" id="sidebar"></aside>
+    <main class="chat-workspace feature-workspace">
+      <header class="chat-header">
+        <div class="header-left">
+          <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation sidebar">☰</button>
+          <div class="header-title-box"><h3>Learning Roadmaps</h3><p>Personalized milestones with saved progress</p></div>
+        </div>
+        <a class="header-chat-link" href="index.html">Return to Chat</a>
+      </header>
+      <div class="feature-page-content">
+        <section class="page-heading">
+          <p class="eyebrow">Plan your next step</p>
+          <h1>Build a learning roadmap</h1>
+          <p>Choose a listed career or enter any profession. Carrevo reuses catalog roadmaps where available and can generate a custom path otherwise.</p>
+        </section>
+        <div class="feature-grid roadmap-grid">
+          <section class="feature-card">
+            <h2>Personalize your path</h2>
+            <form id="roadmap-form">
+              <label class="field-label" for="career-select">Career or subject</label>
+              <input id="career-select" list="career-suggestions" maxlength="120" placeholder="e.g. nursing, teaching, accounting" required>
+              <datalist id="career-suggestions"></datalist>
+              <label class="field-label" for="known-skills">Skills you already know</label>
+              <textarea id="known-skills" rows="3" placeholder="For example: Python, SQL, Git"></textarea>
+              <p class="field-help">Separate skills with commas. Known skills personalize the roadmap and its saved progress.</p>
+              <button class="btn-primary" id="roadmap-submit" type="submit">Generate roadmap</button>
+            </form>
+            <p class="page-status" id="roadmap-status" role="status" aria-live="polite"></p>
+          </section>
+          <section class="feature-card roadmap-results" id="roadmap-results" aria-live="polite">
+            <div class="empty-state"><span>🗺️</span><h2>Your roadmap will appear here</h2><p>Select a career to see stages, technologies, projects, and progress.</p></div>
+          </section>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="js/auth.js"></script>
+  <script src="js/sidebar.js"></script>
+  <script src="js/page-shell.js"></script>
+  <script src="js/roadmaps-page.js"></script>
+</body>
+</html>

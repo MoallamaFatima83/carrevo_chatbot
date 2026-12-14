@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skills &amp; Knowledge Quiz — Carrevo</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%231e1b4b'/><text y='72' x='50' text-anchor='middle' font-size='62' font-family='system-ui,sans-serif' fill='%238b5cf6'>C</text></svg>">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="quiz">
+  <div class="app-container">
+    <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+    <aside class="sidebar" id="sidebar"></aside>
+    <main class="chat-workspace feature-workspace">
+      <header class="chat-header">
+        <div class="header-left">
+          <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation sidebar">☰</button>
+          <div class="header-title-box"><h3>Skills &amp; Knowledge Quiz</h3><p>Practice a topic or assess your current strengths</p></div>
+        </div>
+        <a class="header-chat-link" href="index.html">Return to Chat</a>
+      </header>
+      <div class="feature-page-content">
+        <section class="page-heading">
+          <p class="eyebrow">Practice and assess</p>
+          <h1>Skills &amp; Knowledge Quiz</h1>
+          <p>Choose an existing topic or enter a custom subject. Results highlight strengths and areas to practice.</p>
+        </section>
+        <section class="feature-card quiz-page-card">
+          <div class="quiz-controls">
+            <div>
+              <label class="field-label" for="quiz-topic">Topic or subject</label>
+              <input id="quiz-topic" list="quiz-topics" maxlength="120" placeholder="e.g. nursing fundamentals, accounting, Python" autocomplete="off">
+              <datalist id="quiz-topics"></datalist>
+            </div>
+            <div>
+              <label class="field-label" for="quiz-difficulty">Difficulty</label>
+              <select id="quiz-difficulty">
+                <option value="beginner">Beginner</option>
+                <option value="intermediate">Intermediate</option>
+                <option value="advanced">Advanced</option>
+              </select>
+            </div>
+            <div>
+              <label class="field-label" for="quiz-count">Questions</label>
+              <select id="quiz-count">
+                <option value="5">5 questions</option>
+                <option value="10">10 questions</option>
+              </select>
+            </div>
+            <button type="button" class="btn-primary" id="quiz-start">Start quiz</button>
+          </div>
+          <p class="page-status" id="quiz-status" role="status" aria-live="polite">Loading quiz topics…</p>
+          <form id="quiz-page-form"></form>
+          <section class="quiz-page-result hidden" id="quiz-page-result" aria-live="polite"></section>
+        </section>
+      </div>
+    </main>
+  </div>
+  <script src="js/auth.js"></script>
+  <script src="js/sidebar.js"></script>
+  <script src="js/page-shell.js"></script>
+  <script src="js/quiz-page.js"></script>
+</body>
+</html>

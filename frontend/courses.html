@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Course Knowledge — Carrevo</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%231e1b4b'/><text y='72' x='50' text-anchor='middle' font-size='62' font-family='system-ui,sans-serif' fill='%238b5cf6'>C</text></svg>">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="courses">
+  <div class="app-container">
+    <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+    <aside class="sidebar" id="sidebar"></aside>
+    <main class="chat-workspace feature-workspace">
+      <header class="chat-header">
+        <div class="header-left">
+          <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation sidebar">☰</button>
+          <div class="header-title-box"><h3>Course Knowledge</h3><p>Explore local and researched learning options</p></div>
+        </div>
+        <a class="header-chat-link" href="index.html">Return to Chat</a>
+      </header>
+      <div class="feature-page-content">
+        <section class="page-heading">
+          <p class="eyebrow">Explore subjects</p>
+          <h1>Course Knowledge</h1>
+          <p>Search courses, careers, subjects, and skills. Custom topics are researched when they are not in the local catalogue.</p>
+        </section>
+        <section class="feature-card">
+          <form class="course-filters" id="course-search-form">
+            <label class="sr-only" for="course-search">Search courses</label>
+            <input id="course-search" type="search" list="course-suggestions" placeholder="Search any course, career, subject, or skill" autocomplete="off">
+            <datalist id="course-suggestions"></datalist>
+            <button type="submit" class="btn-primary" id="course-search-submit">Search</button>
+            <label class="sr-only" for="course-category">Filter by category</label>
+            <select id="course-category"><option value="">All categories</option></select>
+          </form>
+          <p class="page-status" id="course-status" role="status" aria-live="polite">Loading courses…</p>
+          <div class="course-layout">
+            <div class="course-list" id="course-list" aria-label="Available courses"></div>
+            <section class="course-detail feature-card" id="course-detail" aria-live="polite">
+              <div class="empty-state"><span>📚</span><h2>Select a course</h2><p>Course details will appear here.</p></div>
+            </section>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+  <script src="js/auth.js"></script>
+  <script src="js/sidebar.js"></script>
+  <script src="js/page-shell.js"></script>
+  <script src="js/courses-page.js"></script>
+</body>
+</html>
